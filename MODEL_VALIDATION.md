@@ -1,0 +1,6 @@
+# Model validation
+Five automated tests passed: benchmark price-ratio reconciliation, allocation constraints, deterministic rerun consistency, risk identities, and invariance of earlier NAV to a future price perturbation. These are targeted checks, not independent audit or proof of absence of all bias.
+
+Initial entry fee is reflected in total return but not in daily return statistics or drawdown baseline. CAGR uses calendar days; Calmar uses 252 trading-day annualization. Sharpe and alpha assume zero risk-free rate; Sortino uses zero target. VaR/CVaR are empirical daily loss estimates, not forecasts. Initial execution is first trading close of 2015. Optimization assumes fractional holdings and fully invested long-only weights. Costs approximate traded notional and do not include taxes, spread or market impact. ETF universe selected retrospectively; selection bias remains. Subperiod comparisons are retrospective, not untouched holdout tests. Sensitivity varies one parameter at a time. Provider prices have not been independently reconciled. Data redistribution rights have not been verified.
+
+Public edition: all five tests were rerun on independently generated synthetic prices. No historical results, original workbook or report are bundled. Synthetic stress windows do not represent actual market events.

@@ -1,0 +1,10 @@
+test_allocations (test_backtest.Validation.test_allocations) ... ok
+test_benchmark (test_backtest.Validation.test_benchmark) ... ok
+test_future_prices (test_backtest.Validation.test_future_prices) ... ok
+test_risk (test_backtest.Validation.test_risk) ... ok
+test_saved_results (test_backtest.Validation.test_saved_results) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.721s
+
+OK
